@@ -1,14 +1,32 @@
 {
  "stats": {
-  "total": 568,
+  "total": 570,
   "supported": 26,
   "contradicted": 46,
   "misleading": 12,
   "outdated": 1,
-  "insufficient": 483,
-  "actualizado": "2026-12-11 12:41 UTC"
+  "insufficient": 485,
+  "actualizado": "2026-12-11 12:46 UTC"
  },
  "verdicts": [
+  {
+   "tweet": "La solidaridad de la gente en Bogotá ha sido maravillosa. Somos una nevera... pero una nevera generosa, llena y siempre lista a ayudar. \n\nA esta hora, superamos las 1.800 toneladas de ayuda humanitaria enviadas desde nuestra ciudad a las zonas más afectadas por el terremoto. \n\nA [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.6,
+   "reasoning": "No se encontró ninguna fuente que mencione la cifra de 1.800 toneladas de ayuda enviada desde Bogotá. Los titulares disponibles hablan de ayuda internacional y movilizaciones de fondos, pero no de toneladas de ayuda. Por lo tanto, no hay evidencia suficiente para confirmar ni refutar la afirmación.",
+   "outlets": [],
+   "fecha": "2026-12-11 12:46"
+  },
+  {
+   "tweet": "Informamos al país sobre la situación de los incendios forestales:\n\nEn Tolima, San Luis y Ortega se encuentran controlados con personal en tierra y apoyo aéreo. Carmen de Apicalá permanece activo y se desplazan unidades de refuerzo desde San Luis.\n\nEn Quindío, Génova fue [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.85,
+   "reasoning": "No se encontró ninguna fuente que mencione a Carmen de Apicalá, a unidades de refuerzo desde San Luis o a la presencia de Génova en Quindío. Los titulares encontrados se refieren a despliegues militares en España y no a la situación descrita en la afirmación.",
+   "outlets": [],
+   "fecha": "2026-12-11 12:44"
+  },
   {
    "tweet": "‼️Esto es increíble de creer, el ilegítimo estuvo en Buenaventura, puerto afectado gravemente por el terremoto y lo único que se le ocurrió llevarle a la población afectada, fueron unos balones de fútbol que le sobraron de la campaña.\nIndignante. 🫢🤦‍♂️🫣 [enlace]",
    "claim_type": "event_claim",
