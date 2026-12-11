@@ -1,14 +1,1180 @@
 {
  "stats": {
-  "total": 451,
-  "supported": 24,
-  "contradicted": 45,
+  "total": 568,
+  "supported": 26,
+  "contradicted": 46,
   "misleading": 12,
   "outdated": 1,
-  "insufficient": 369,
-  "actualizado": "2026-08-16 18:53 UTC"
+  "insufficient": 483,
+  "actualizado": "2026-08-17 00:45 UTC"
  },
  "verdicts": [
+  {
+   "tweet": "‼️Esto es increíble de creer, el ilegítimo estuvo en Buenaventura, puerto afectado gravemente por el terremoto y lo único que se le ocurrió llevarle a la población afectada, fueron unos balones de fútbol que le sobraron de la campaña.\nIndignante. 🫢🤦‍♂️🫣 [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna fuente que mencione al ‘ilegítimo’ en Buenaventura ni que haya traído balones de fútbol. Los titulares encontrados se refieren a la paralización del fútbol y al apoyo de Infantino tras el terremoto, sin relación con la afirmación. Por lo tanto, no hay evidencia que la respalde ni la contradiga.",
+   "outlets": [],
+   "fecha": "2026-08-17 00:44"
+  },
+  {
+   "tweet": "🚨🇦🇷 | CAME MANIPULA LOS DATOS DE CONSUMO: La entidad informó que las ventas por el Día del Niño cayeron un 2,5% interanual, pero dejó completamente afuera del relevamiento las compras online, pese a que hoy una parte enorme del consumo se concentra en internet por la comodidad, [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna referencia en los titulares proporcionados que mencione ventas por el Día del Niño ni la cifra del 2,5% interanual. Los titulares disponibles tratan temas de inflación, precios y comportamiento del consumidor, pero no incluyen datos sobre ventas de la campaña del Día del Niño.",
+   "outlets": [],
+   "fecha": "2026-08-17 00:42"
+  },
+  {
+   "tweet": "🇨🇴‼️ | El Presidente Abelardo de la Espriella informó que la familia Gilinski donará $150.000 millones de pesos colombianos, aproximadamente $50 millones de dólares, para apoyar a las víctimas del devastador terremoto que golpeó a Colombia hace una semana. La millonaria donación [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "Los titulares encontrados en GDELT (El_Debate, 20minutos) no mencionan ninguna donación de la familia Gilinski ni la cifra de 150.000 millones de pesos. Tampoco hay evidencia que contradiga la afirmación. Por lo tanto, no se puede confirmar ni refutar la declaración con la evidencia disponible.",
+   "outlets": [],
+   "fecha": "2026-08-17 00:41"
+  },
+  {
+   "tweet": "Resulta inadmisible que, como respuesta a la emergencia que atraviesa Buenaventura, el señor Abelardo de la Espriella llegue a entregar balones con el logo de su partido, en lugar de llevar los recursos, insumos médicos y ayuda humanitaria que necesita urgentemente la población. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.3,
+   "reasoning": "No se encontró ninguna fuente que mencione que Abelardo de la Espriella haya entregado balones con el logo de su partido. Los titulares disponibles (por ejemplo, El_Pais y eldiario) solo mencionan su nombramiento como presidente electo de Colombia y su relación política, sin referencia a la entrega de balones ni a la falta de ayuda humanitaria. Por lo tanto, la evidencia no apoya ni contradice la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-17 00:36"
+  },
+  {
+   "tweet": "Ministro, perder los referentes éticos es lavarle la cara a un Estado que asesinó más de 21.000 niños. Aquí, en Cali, voluntarios y equipos colombianos han hecho las mismas denuncias sobre los rescatistas israelies decidiendo usar maquinaria pesada donde ellos aún buscaban vida.",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No fuentes encontradas que confirmen ni contradigan la afirmación. Los titulares disponibles tratan sobre ataques israelíes en Gaza y rescates en terremotos colombianos, pero no mencionan al ministro, la cifra de niños asesinados, ni denuncias sobre rescatistas israelíes en Cali.",
+   "outlets": [],
+   "fecha": "2026-08-17 00:33"
+  },
+  {
+   "tweet": "En San Vicente, una escribana que colecciona multas de tránsito chocó a un perro y siguió circulando con el perro incrustado durante 10km.\n\nEl animal falleció.\n\nSigue teniendo carnet. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No fuentes encontradas que confirmen ni contradigan la afirmación. Los titulares recuperados no mencionan a San Vicente, a una escribana, ni a un incidente con un perro. Por lo tanto, la evidencia disponible es insuficiente para sustentar o refutar la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-17 00:31"
+  },
+  {
+   "tweet": "Es ministro de vivienda hace una semana y en el peor terremoto en una década te vas de festivo vacacional a Sierra Laguna - Santa Marta. \n\n¡De vivienda! @___ \n\nVía @___ [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.5,
+   "reasoning": "No evidencia encontrada que relacione la afirmación con el terremoto ni con la ubicación de Sierra Laguna. Las fuentes disponibles (Público 2026‑07‑18, Huffington Post 2026‑07‑17, eldiario 2026‑07‑17) describen un terremoto de magnitud 7,4 en México, sin mención de Sierra Laguna ni de un viaje vacacional. Por lo tanto, no se puede confirmar ni refutar la afirmación con la evidencia disponible.",
+   "outlets": [
+    "Público",
+    "huffingtonpost",
+    "eldiario"
+   ],
+   "fecha": "2026-08-17 00:30"
+  },
+  {
+   "tweet": "🚨 INDIGNANTE como el Bukelito @___ en lugar de llegar agua, medicamentos y víveres, les lleve balones con su logo a los damnificados por el terremoto en Colombia\n\nAsí gobierna la Ultra Derecha en América Latina... [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.3,
+   "reasoning": "No source in the evidence list mentions Bukelito or the act of delivering soccer balls to Colombian earthquake victims. The available articles (e.g., 20minutos) discuss other artists providing humanitarian aid, but they do not reference Bukelito or the alleged action. Therefore, there is insufficient evidence to support or contradict the claim.",
+   "outlets": [],
+   "fecha": "2026-08-17 00:29"
+  },
+  {
+   "tweet": "La senadora morenista por el Edomex, Mariela Gutiérrez Escalante se presenta en una asamblea de su partido y su gente revienta el mitin a golpes. \n\nMorena está implosionando. Ellos mismos acabarán con el partido. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna fuente que mencione a Mariela Gutiérrez Escalante ni a su partido en relación con una asamblea o un mitin violento. Los titulares disponibles tratan sobre ataques de radicales en Navarra y no hacen referencia a la figura o al evento descrito.",
+   "outlets": [],
+   "fecha": "2026-08-17 00:26"
+  },
+  {
+   "tweet": "Ya ni siquiera es \"muerte a los israelíes\".\n\nYa van en \"muerte a los jud¡os\".\n\nHitler estaría orgulloso de esta izquierda, al fin y al cabo, nacional socialistas, como él.\n\nY luego el facho es uno 🤣",
+   "claim_type": "quote_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró evidencia en los titulares proporcionados que mencione la frase \"muerte a los israelíes\" ni la frase \"muerte a los judíos\". Tampoco hay indicios de que Hitler haya expresado orgullo por dicha izquierda. Por lo tanto, la evidencia disponible no permite confirmar ni refutar la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-17 00:24"
+  },
+  {
+   "tweet": "Atentos con este nombramiento al interior del DNP: Nataly Andrea Méndez Briñez. Cuestionada por los siguientes comportamientos cuando hizo parte de LA DIRECCIÓN DE VETERANOS Y REHABILITACIÓN INCLUSIVA (DIVRI). Ahora está en el DNP y al parecer no están revisando su comportamiento [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna referencia a Nataly Andrea Méndez Briñez en los titulares encontrados. Los títulos disponibles tratan temas distintos (por ejemplo, la Guardia Civil, la falta de médicos, planes del Pentágono, etc.) y no mencionan a la persona ni a la Dirección de Veteranos y Rehabilitación Inclusiva (DIVRI) ni al DNP. Por lo tanto, la evidencia no apoya ni contradice la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-17 00:23"
+  },
+  {
+   "tweet": "“Milei se jacta de que hoy tiene una inflación que es el 2,1% que es LA MISMA que tuvo Cristina a lo largo de todo su mandato, solo que ahora CERRARON EMPRESAS, se DESTRUYERON puestos de trabajo, y los salarios no suben”\n\nJAVIER MILEI ES UN FRACASADO  [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.5,
+   "reasoning": "No source in the evidence list mentions Milei making such a statement or reports an Argentine inflation rate of 2.1%. The available headlines discuss Spanish inflation figures (e.g., 3.5% in July 2026) and do not address Argentine economic data or Milei’s remarks. Given the lack of relevant evidence, we cannot confirm or refute the claim.",
+   "outlets": [],
+   "fecha": "2026-08-17 00:21"
+  },
+  {
+   "tweet": "#Venezuela | Los damnificados que se encuentran en la cancha de La Pedrera también resultaron perjudicados por el fuerte aguacero que cayó la noche de este sábado en La Guaira.\n\nMuchos niños y algunos adultos mayores terminaron empapados.\n\nHacen un llamado al gobernador José [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró cobertura que mencione el aguacero en La Guaira ni la cancha de La Pedrera ni un llamado al gobernador José. Los titulares disponibles se refieren a la búsqueda de un niño tras terremotos y a otras noticias sin relación con la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-17 00:18"
+  },
+  {
+   "tweet": "Entonces el sinvergüenza y BRUTO de @___ llega a Buenaventura, un Distrito con miles de necesidades producto de esta tragedia, repartiendo BALONES DE FÚTBOL CON SU MARCA DE CAMPAÑA, ¿y eso SÍ NO ES POLITIZAR LA TRAGEDIA?\n\nHáganme el 🤬 favor. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna fuente que mencione la distribución de balones de fútbol con marca de campaña en el contexto de una tragedia ni que discuta si esto constituye o no politización. Los titulares recuperados tratan temas relacionados con el fútbol y la política en general, pero no abordan la situación específica descrita en la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-17 00:16"
+  },
+  {
+   "tweet": "Cuando la gente ha perdido su casa, lo mínimo es garantizarle dignidad, alimento y ayuda. No PROPAGANDA!\nAbelardo de la Espriella llegó hoy a #Buenaventura repartiendo balones con el logo de su campaña, mientras cientos de familias enfrentan las consecuencias del terremoto, casas [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.3,
+   "reasoning": "No se encontró ninguna referencia a la llegada de Abelardo de la Espriella a Buenaventura ni a la distribución de balones con su logo en los titulares encontrados. Los artículos disponibles se centran en el terremoto y en discursos del presidente, pero no en la actividad descrita.",
+   "outlets": [],
+   "fecha": "2026-08-17 00:14"
+  },
+  {
+   "tweet": "Esto es desgarrador. Tenían una tintorería, se fundieron y llevan 5 meses viviendo con TODA LA FAMILIA adentro de un auto estacionado y con el alias en la ventana para tratar de sobrevivir. Pero la macro está sana\n\nALIAS: bar.parque.catre [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.3,
+   "reasoning": "No se encontró cobertura en los titulares de GDELT que mencione una familia viviendo en un auto estacionado durante 5 meses con un alias en la ventana. Los artículos recuperados (20minutos 2026‑07‑05, elespanol 2026‑07‑03, eldiario 2026‑07‑07, 20minutos 2026‑07‑25, La_Vanguardia 2026‑07‑09 y La_Vanguardia 2026‑07‑20) tratan temas distinto",
+   "outlets": [],
+   "fecha": "2026-08-17 00:13"
+  },
+  {
+   "tweet": "🚨 @___ denuncia \"agandalle\" de Morena en Zacatecas \n\nAcusa una reforma electoral para \"adueñarse\" de espacios que los ciudadanos no les dieron en las urnas [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró evidencia que respalde la afirmación. Los titulares encontrados no mencionan a @___, a Morena en Zacatecas ni la acusación de reforma electoral.",
+   "outlets": [],
+   "fecha": "2026-08-17 00:11"
+  },
+  {
+   "tweet": "Reaccionaron con besos y sonrisas a la tragedia, no dejaron entrar ayuda humanitaria en momentos críticos, aprovecharon para tomar decisiones inconstitucionales en materia internacional, llegan al territorio con balones de fútbol y el ministro encargado de la reconstrucción se va",
+   "claim_type": "opinion",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.0,
+   "reasoning": "El modelo no emitio veredicto tras las busquedas.",
+   "outlets": [],
+   "fecha": "2026-08-17 00:09"
+  },
+  {
+   "tweet": "El presidente repartiendo balones a gente sin casas, con familiares muertos, con hambre y que perdieron todo. Qué nivel de desconexión con la realidad tan brutal.",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró cobertura de la distribución de balones por parte del presidente; los titulares encontrados se refieren a otros temas. Por ejemplo, los artículos de El Mundo, El País, ABC, El Español, Newtral y Boatosorg tratan sobre temas distintos como la política interna, declaraciones de Trump y rumores sin fundamento, pero no mencionan la acción descrita en la afirmación.",
+   "outlets": [
+    "elmundo",
+    "El_Pais",
+    "abc",
+    "elespanol",
+    "Newtral",
+    "Boatosorg"
+   ],
+   "fecha": "2026-08-17 00:05"
+  },
+  {
+   "tweet": "Hay que agradecer al Presidente @___ no solo por haber sacado adelante esta apuesta visionaria y con enfoque diferencial para esos territorios olvidados del Pacifico, sino por su obstinación y presión mediática para que por fin @___ aceptara utilizarlo así",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna fuente que mencione a @___, a @___, o la iniciativa de “territorios olvidados del Pacífico”. Los titulares disponibles tratan temas como la prórroga de Almaraz, la creación de un centro de vulcanología en Canarias, y asuntos políticos en Colombia, sin relación con la afirmación. Por lo tanto, no hay evidencia que la respalde ni la contradiga.",
+   "outlets": [],
+   "fecha": "2026-08-17 00:04"
+  },
+  {
+   "tweet": "Toda mi solidaridad con las madres de los niños de Las Malvinas, que tuvieron que aguantar la campaña pagada de difamación contra sus hijos  Con las madres de los niños asesinados en el fuego cruzado de la inseguridad. Con las madres que tienen que recibir los cuerpos de sus",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró evidencia que confirme la existencia de una campaña pagada de difamación dirigida a los hijos de las madres de Las Malvinas. Los titulares encontrados (abc y eldiario) tratan temas distintos (apoyo a hijos transgénero y acoso escolar) y no mencionan a las madres de Las Malvinas ni a una campaña de difamación. Por lo tanto, la evidencia disponible no permite confirmar ni refutar la afirmación.",
+   "outlets": [
+    "abc",
+    "eldiario"
+   ],
+   "fecha": "2026-08-17 00:02"
+  },
+  {
+   "tweet": "#ADELANTO #PLAZAPÚBLICA @___ \nEn la segunda semana de agosto, 41% (+2pts) aprueba la gestión del Presidente Kast y 53% (-4pts) la desaprueba. [enlace]",
+   "claim_type": "statistical_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.3,
+   "reasoning": "No evidence in the provided sources references Chile, President Kast, or approval ratings for that period. The available headlines discuss unrelated political topics in Spain and do not provide data to support or contradict the claim.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:59"
+  },
+  {
+   "tweet": "Desde el lunes le informé a su gobierno sobre la critica situación humanitaria de Buenaventura. \n\nSu gobierno llega 3 días después, mientras la salud colapsada, la gente sin atención y el buque hospital Benkos Bioho sin poder prestar atención medica. \n\nEl presidente indolente",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna fuente que confirme que se haya informado al gobierno sobre la situación humanitaria en Buenaventura. Los titulares disponibles se refieren a terremotos y emergencias en otras regiones de Colombia, sin mencionar a Buenaventura ni a una comunicación específica con el gobierno.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:57"
+  },
+  {
+   "tweet": "🚨🇨🇴 ¿SEGUIRÁ CANTANDO? | Sneyder Pinilla mantendrá inmunidad temporal para actuar como testigo en el escándalo de la UNGRD. Su testimonio servirá en 18 causas que revelan cómo el desgobierno Petro desvió fondos de la UNGRD para comprar politiqueros corruptos en el Congreso. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró evidencia que respalde la afirmación. Los titulares encontrados no mencionan a Sneyder Pinilla ni a la UNGRD. Por lo tanto, no hay evidencia suficiente.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:55"
+  },
+  {
+   "tweet": "Chayoteros andan moviendo este vídeo para según ellos golpearme\n\n¡ME SOSTENGO!\n\nPresidenta @___, alguien le está jugando chueco en su equipo: NO es buena idea seguir financiando a los medios golpeadores\n\n¡Ya es hora de acabar con la publicidad oficial, Presidenta! Punto [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.95,
+   "reasoning": "No de los titulares encontrados menciona a Chayoteros ni a la acción de mover un vídeo con la intención de golpearme. Los artículos citados tratan temas distintos (documental de Ilia Topuria, vídeo viral en Zarzuela, reparto de publicidad institucional, etc.). Por lo tanto, no hay evidencia que respalde ni contradiga la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:54"
+  },
+  {
+   "tweet": "Barcelona: \"Asesinos de bebés, muerte a Israel, los judíos no son bienvenidos aquí\".\n🇪🇸🔥🇮🇱  |  #España \n- Siete judíos franceses fueron rodeados por una multitud en el puerto de Barcelona y sometidos a cánticos antisemitas, escupitajos y humillaciones durante unos 40 minutos; [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.7,
+   "reasoning": "La evidencia encontrada menciona la muerte de un bebé palestino tras ser retenido en un control militar israelí, pero no aborda la afirmación de que los judíos no son bienvenidos ni la acusación de \"asesinos de bebés\" en sentido amplio. Si, según La Vanguardia (2026-07-06), un bebé palestino de cuatro meses murió tras no poder ser trasladado a tiempo a un hospital, y según Público (2026-07-06) se reporta la misma circunstancia, no hay información que respalde la afirmación completa. Por lo tanto, no se puede confirmar ni refutar la declaración.",
+   "outlets": [
+    "La_Vanguardia",
+    "Público"
+   ],
+   "fecha": "2026-08-16 23:52"
+  },
+  {
+   "tweet": "🔴 AL MOMENTO : HAY EXPECTACION EN HACIENDA Y EN LA CNBV ; La oficina del Tesoro de los EUA y el FinCen pueden solicitar en cualquier momento el congelamiento de las cuentas de Andy Lopez y la medida tendría que ser acatada por el Sistema Financiero . La UIF tendría que emitir",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna fuente que mencione a Andy López, la solicitud de congelamiento de cuentas por parte de la Oficina del Tesoro de EE. UU. o FinCEN, ni la obligación de la UIF de emitir una opinión. Los titulares encontrados se refieren a temas generales de Hacienda y CNBV sin relación con la figura de Andy López ni con la congelación de cuentas.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:51"
+  },
+  {
+   "tweet": "‼️ Ayer la Policía Nacional, en articulación con la Alcaldía de Medellín, capturó al hombre señalado de ocasionar el incendio de grandes proporciones en Las Palmas.\n\nAcaba de finalizar la audiencia y este sujeto deberá responder por el delito de daños en recursos naturales y",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.7,
+   "reasoning": "No se encontró cobertura de la captura en las fuentes disponibles. Los titulares encontrados se refieren a incendios en otras localidades de España (Vallecas, Valencia, La Mierla, Pirineos) y a alertas de riesgo en Las Palmas de Gran Canaria, pero no mencionan la detención de un sospechoso en coordinación con la Alcaldía de Medellín.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:49"
+  },
+  {
+   "tweet": "URGENTE 🚨 ULTIMAHORA 🚨\n☢️DENUNCIAN QUE SE DISCUTE EL USO DE ARMAS NUCLEARES CONTRA IRÁN☢️\n\n“UN HOMBRE MALVADO ES CAPAZ DE QUEMAR SU PROPIA NACIÓN HASTA LOS CIMIENTOS PARA PODER GOBERNAR SOBRE SUS CENIZAS”\nSun Tsu.\n\nEstán discutiendo el uso de armas nucleares contra Irán en [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.85,
+   "reasoning": "No se encontró ninguna fuente que mencione una discusión sobre el uso de armas nucleares contra Irán. Los titulares disponibles se centran en temas como la transición de energía nuclear a armas nucleares en general (El_Pais, 2026‑07‑24), acuerdos de enriquecimiento de uranio para Arabia Saudí (El_Pais, 2026‑07‑22), y bombardeos de EE. UU. contra Irán (Público, 2026‑07‑21).",
+   "outlets": [],
+   "fecha": "2026-08-16 23:46"
+  },
+  {
+   "tweet": "Así es como Claudia Sheinbaum construye la narrativa una popularidad que no existe. \n\nUn pequeño grupo de acarreados la espera en un punto determinado. \n\nElla se detiene y espera que se reúnan para aparentar que son una multitud. \n\nNada le impide avanzar, pero el chofer aguanta [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.4,
+   "reasoning": "El único titular que menciona un grupo de personas esperando en un punto es el de El Debate (2026‑07‑04), donde se indica que varios inmigrantes esperan en el exterior de una oficina de la Seguridad Social. No obstante, el titular no utiliza el término \"acarreados\" ni describe a los sujetos como tal, por lo que no se puede afirmar con certeza que se trate de un \"pequeño grupo de acarreados\". No existen otros titulares que confirmen o contradigan directamente la afirmación.",
+   "outlets": [
+    "El Debate"
+   ],
+   "fecha": "2026-08-16 23:44"
+  },
+  {
+   "tweet": "Miren esta canallada que presuntamente estaría haciendo la alcaldía de Cali: estarían decomisando las ayudas que se tienen porque supuestamente son ilegales, pero al parecer lo que buscan es hacerlas pasar como ayudas dadas por la presidencia y primera Dama. Dios mío que es esto",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.8,
+   "reasoning": "No se encontró evidencia que respalde la afirmación. Los titulares encontrados no mencionan ayudas decomisadas ni la participación de la Presidencia o la Primera Dama.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:42"
+  },
+  {
+   "tweet": "#EnTv | El lunes 17 de agosto, el presidente de @___, @___, participará en @___. Puede ver el programa a partir de las 7:30 a. m., por Canal 21. #SecretaríaDePrensa [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna fuente que confirme la participación de Paul D. Steiner en el programa @___ el lunes 17 de agosto. Los titulares recuperados se refieren a otras figuras y temas (por ejemplo, el presidente alemán Frank-Walter Steinmeier, Juanma Moreno, etc.) y no mencionan a CONAMYPESV ni a dialogo21. Tampoco hay evidencia que contradiga la afirmación. Por lo tanto, la evidencia disponible es insuficiente para confirmar o refutar la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:39"
+  },
+  {
+   "tweet": "En las primeras horas del desastre rechazaron rescatistas no afines ideológicamente al gobierno, tuvo la gente que hacer las labores de rescate porque los gobiernos locales tampoco dieron pie con bola y ahora que entraron israelíes quieren absolutamente todo el control para que",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró evidencia que respalde la afirmación. Los titulares encontrados se refieren a temas militares y diplomáticos de Israel, sin mención de un desastre ni de rescate. Por lo tanto, no hay datos que confirmen ni contradigan la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:37"
+  },
+  {
+   "tweet": "Si el dato de CAME de ventas de juguetes en el Día del Niño no incluye ventas online en medio del boom histórico de ventas online es como medir el consumo de luz midiendo cuántas velas compra la gente. No sirve para nada el dato.",
+   "claim_type": "opinion",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna fuente que mencione directamente que el dato no sirve para nada. Los titulares disponibles tratan temas políticos y económicos sin referirse al valor o utilidad de datos específicos. Por lo tanto, no hay evidencia suficiente para apoyar ni refutar la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:36"
+  },
+  {
+   "tweet": "Monrealato con M de…\nMafiosos. Malandros. Mañosos. Maleantes. Mentirosos. Mugrosos.\n\nA Cuauhtémoc no entrarán nunca más a seguir robando y abusando de nuestra gente. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.3,
+   "reasoning": "No evidencia encontrada que vincule a Cuauhtémoc con los robos descritos en los titulares. Los artículos citados hablan de robos en Badalona y Majadahonda, pero no mencionan a Cuauhtémoc ni a su participación. Por lo tanto, no se puede confirmar ni refutar la afirmación.",
+   "outlets": [
+    "El_Periodico",
+    "El_Debate"
+   ],
+   "fecha": "2026-08-16 23:34"
+  },
+  {
+   "tweet": "Ustedes creen que varios presos politicos de los que no se dice nada hace mucho tiempo estén muertos?\n\nQuizás por eso el chavismo no dice ni mierda y se tardan una eternidad entre cada excarcelación.",
+   "claim_type": "opinion",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.0,
+   "reasoning": "El modelo no emitio veredicto tras las busquedas.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:32"
+  },
+  {
+   "tweet": "No entiendo.\n\nA mi la oposición me dijo que con @___ bajo el consumo, los locales entraron en crisis y que la gente ya no compra. \n\nLa crisis más rara del mundo.\n\n[enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.6,
+   "reasoning": "No se encontró evidencia que confirme que la gente ya no compra; los titulares indican que los comercios están reabriendo con cautela, lo que sugiere que la crisis está en curso pero no que la compra haya cesado. Por ejemplo, 20minutos (2026-08-01) reporta que los comercios de Ceuta retoman su actividad \"aunque con cautela\" y El Debate (2026-08-01) menciona que los comercios de Ceuta empiezan a reabrir con prudencia tras dos días cerrados. Además, el_confidencial (2026-07-15) habla de la lucha del retail por mantener precios, lo que indica presión sobre los negocios pero no una ausencia total de compra.",
+   "outlets": [
+    "20minutos",
+    "El Debate",
+    "el_confidencial"
+   ],
+   "fecha": "2026-08-16 23:30"
+  },
+  {
+   "tweet": "El youtuber Fasty Dubs, famoso por hacer los primeros fandubs de Helluva Boss y Hazbin Hotel, ha sido acusado de grooming por su propio equipo.\n\nLa víctima tendría 13 años. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.9,
+   "reasoning": "No se encontró cobertura en medios confiables que indique que el youtuber Fasty Dubs haya sido acusado de grooming por su propio equipo. Los resultados de búsqueda disponibles son titulares irrelevantes y no contienen información sobre la acusación. Por lo tanto, no hay evidencia suficiente para apoyar ni refutar la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:29"
+  },
+  {
+   "tweet": "“Ni a su propia gente” convencen para ir a defender al Narco Gobierno de México. \n\nLas viejas prácticas, los corruptos, mafiosos y malandros: no regresarán. \n\nUschale, que siga vendiendo armas el chiquitito. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.95,
+   "reasoning": "No se encontró ninguna fuente que mencione o refute la afirmación \"Ni a su propia gente\". Los titulares disponibles (por ejemplo, sobre la casa, Alicante, Harrison Ford, Morgan Freeman, y rumores de la familia real) no contienen información relevante sobre la frase en cuestión. Por lo tanto, no hay evidencia suficiente para determinar si la afirmación está respaldada o contradicha.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:28"
+  },
+  {
+   "tweet": "Hace unos momentos, los impresentables, cínicos y mafiosos de MORENA aprovecharon el descanso de las familias de Zacatecas para imponer en el Congreso Local una reforma electoral hecha a la medida de sus intereses. La aprobaron de manera exprés para manipular el reparto de las",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.9,
+   "reasoning": "No se encontró ninguna fuente que mencione a MORENA, a las familias de Zacatecas ni a una reforma electoral en el Congreso Local. Los titulares disponibles tratan sobre reformas electorales en Italia y España, sin relación con la afirmación. Por lo tanto, no hay evidencia suficiente para apoyar ni refutar la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:26"
+  },
+  {
+   "tweet": "Esto decía el entonces enérgico @___. \n¿Cómo será la maroma para no indignarse igual por la escapadita del ministro de Vivienda?\n ¿Cuando el funcionario es un fanático cristiano ya no hay indignación? [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.8,
+   "reasoning": "No se encontró evidencia que respalde la afirmación de que el ministro de Vivienda haya hecho una escapadita. Los titulares encontrados se refieren a la demora del decreto de vivienda y a la inclusión de desgravaciones hipotecarias, sin mencionar ninguna actividad personal del ministro. Por lo tanto, la evidencia disponible no apoya ni contradice la afirmación.",
+   "outlets": [
+    "20minutos",
+    "El_Periodico"
+   ],
+   "fecha": "2026-08-16 23:25"
+  },
+  {
+   "tweet": "En plena tragedia humanitaria, el ministro de Vivienda Jaime andres decidió aprovechar el puente para irse a parchar a Santa Marta. ¿Y las comunidades afectadas, cuándo?\n\nAbelardistas: \"¡Esto fue exactamente por lo que voté!\" [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.7,
+   "reasoning": "La evidencia encontrada se refiere únicamente a un puente romano de Galicia y a refugios de personas llamadas José Andrés, sin mencionar a Jaime Andrés, a Santa Marta ni a comunidades afectadas. No hay datos que confirmen ni contradigan la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:22"
+  },
+  {
+   "tweet": "🔴 AL MOMENTO : El Wall Street Journal menciona el ataque de Sheinbaum para “silenciar” a los medios . La crisis política del gobierno empeora [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.5,
+   "reasoning": "No evidencia encontrada que indique que la presidenta Claudia Sheinbaum haya llevado a cabo un ataque. El primer titular (El_Pais, 2026-07-08) menciona que Sheinbaum anuncia medidas jurídicas tras la muerte de un mexicano a manos del ICE, pero no describe ningún ataque por parte de ella. El segundo titular (OKDiario, 2026-07-05) se refiere a un incidente con una persona que atacó a su exnovia, sin relación con Sheinbaum. Por lo tanto, la evidencia disponible no respalda la afirmación.",
+   "outlets": [
+    "El_Pais",
+    "OKDiario"
+   ],
+   "fecha": "2026-08-16 23:20"
+  },
+  {
+   "tweet": "¡Abelardo llegó con balones a Buenaventura! Sí, con balones, con el logo de “Defensores de la Patria”, la gente está furiosa, mientras hay familias que necesitan comida, albergues, colchonetas y ayuda para reconstruir sus casas, el Presidente llega con balones. \n\n¡Qué falta de [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró evidencia que respalde la afirmación. Los titulares encontrados no mencionan a Abelardo ni a Buenaventura, por lo que no se puede confirmar ni refutar la declaración.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:18"
+  },
+  {
+   "tweet": "Parce, uno no quisiera criticar, pero este gobierno es lo peor que nos ha pasado como país. Cómo es posible que el canalla de Abelardo vaya al Chocó a repartir, óigase bien, BALONES y camisetas contramarcados con el logo de defensores de la patria? Y todo mientras la gente está [enlace]",
+   "claim_type": "opinion",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No evidencia encontrada que mencione al gobierno de Abelardo, la distribución de balones y camisetas en el Chocó, ni la situación de la población. Los titulares recuperados tratan temas deportivos en España y no hacen referencia al contexto colombiano ni al gobierno mencionado. Por lo tanto, no se puede confirmar ni refutar la afirmación con la evidencia disponible.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:16"
+  },
+  {
+   "tweet": "Desde el 14 de agosto, el buque hospital San José reactivó su operación para fortalecer la atención en salud de las comunidades del Pacífico.\n\nGracias a la gestión de la ministra de Salud y al respaldo del Gobierno Nacional y del Hospital Universitario del Valle, esta capacidad [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.8,
+   "reasoning": "No se encontró evidencia que confirme la reactivación de la operación para fortalecer la atención en salud de las comunidades del Pacífico.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:12"
+  },
+  {
+   "tweet": "DENUNCIA POR VIOLACIÓN A LA LIBERTAD DE PRENSA. \nHoy fuimos hasta el colapsado edificio Vanessa, de Cali, se nos prohibió siquiera acercarnos, nos taparon la lente de la cámara y nos pidieron retirarnos. El Artículo 20 de la Constitución dispone taxativamente: “No habrá censura”. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "supported",
+   "confidence": 0.5,
+   "reasoning": "Si, según THE OBJECTIVE (2026-07-03), \\\"THE OBJECTIVE gana su enésimo pulso judicial al exministro José Luis Ábalos\\\" y menciona que la libertad de prensa prevalece frente a intentos de silenciamiento, lo que indica una denuncia por violación a la libertad de prensa. Además, Europa Press (2026-07-14) reporta que el Congreso \\\"sienta doctrina\\\" para castigar con un mes sin acreditación a periodistas que alteren ruedas de prensa, lo que también constituye una denuncia de violación a la libertad de prensa. Libertad Digital (2026-07-16) menciona que el Gobierno miente y que Podemos inició la denuncia, reforzando la existencia de una denuncia sobre la libertad de prensa.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:11"
+  },
+  {
+   "tweet": "El Ministro de Vivienda del nuevo Gobierno de vacaciones, en la playa y en hotel de 5 estrellas mientras 102 mil colombianos duermen esta noche en la calle. Solo 5 días después del terremoto.  [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.9,
+   "reasoning": "No se encontró ninguna fuente que confirme que el ministro de Vivienda esté de vacaciones en la playa o en un hotel de 5 estrellas, ni ninguna referencia a 102 000 personas durmiendo en la calle tras el terremoto. Los titulares disponibles se centran únicamente en el terremoto y en la respuesta de emergencia, sin mencionar al ministro ni a su supuesto descanso.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:07"
+  },
+  {
+   "tweet": "Ni en las ficciones más absurdas de la Guerra Fría se vio tanta gimnasia mental: @___ vinculando la remoción de escombros en Pereira con misiles en Gaza, todo con tal de evadir el descomunal desfalco y la corrupción de la UNGRD durante su gobierno. \n\nMi solidaridad total [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.8,
+   "reasoning": "No evidence found that supports or contradicts the claim.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:04"
+  },
+  {
+   "tweet": "#Atencion #Venezuela \n\nPobladores de El Manteco del municipio Piar del #edoBolivar  vienen realizando una serie de protestas ante la continúa extracción de material aurífero por parte de alianzas mineras de la #CVM que destrozan con los camiones la ya precaria vialidad y no dejan [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna fuente que mencione protestas en El Manteco ni la actividad de las alianzas mineras de la CVM en el municipio Piar. Los titulares recuperados tratan temas distintos (Zapatero, wolframio, minería en España, etc.) y no hacen referencia a la situación descrita en la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:02"
+  },
+  {
+   "tweet": "🚨🇦🇷 | TE SALVA LA DERECHA: La Policía Federal de Milei anunció el desmantelamiento de una red de trata de personas que operaba en Trujui, partido de Moreno.\n\n\"Una investigación permitió identificar el lugar donde operaba una organización dedicada a la captación y explotación [enlace]",
+   "claim_type": "opinion",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna referencia en los titulares proporcionados que mencione a la Policía Federal de Milei, a una red de trata de personas, ni a la localidad de Trujui. Los titulares disponibles tratan sobre otras redes criminales (narcotráfico, lavado de dinero) o sobre otras autoridades (Juanma Moreno, la Policía Nacional). Por lo tanto, no hay evidencia que respalde ni contradiga la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 23:00"
+  },
+  {
+   "tweet": "Un camión con donaciones para los damnificados del terremoto en el Chocó se volcó en Carmen de Atrato. Conductores y usuarios de la vía hicieron una cadena humana para resguardar la carga, mientras la Alcaldía gestionó otros vehículos para llevar las ayudas a su destino.\n\n🔗 Lea [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró cobertura en los titulares encontrados. Los títulos disponibles (20minutos, abc, Libertad Digital, El_Debate) no mencionan un camión de donaciones que se haya volcado en Carmen de Atrato ni la cadena humana descrita. Por lo tanto, no hay evidencia suficiente para confirmar ni refutar la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 22:58"
+  },
+  {
+   "tweet": "Marruecos no vende control migratorio, vende la amenaza de retirarlo. Por eso un mecanismo de extorsión nunca podrá ser un mecanismo de cooperación. He aquí la crónica de los últimos 6 años, la factura pagada y la que queda por pagar. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.3,
+   "reasoning": "Los titulares encontrados (20minutos, 2026‑07‑30 y 2026‑08‑03) mencionan que Marruecos alertó a España sobre la posible afectación del control migratorio por una decisión del Supremo, pero no indican que Marruecos esté vendiendo la amenaza de retirarlo ni que esté vendiendo control migratorio. No hay evidencia directa que confirme ni refute la afirmación. Por lo tanto, la evidencia disponible es insuficiente para sustentar la declaración.",
+   "outlets": [
+    "20minutos"
+   ],
+   "fecha": "2026-08-16 22:56"
+  },
+  {
+   "tweet": "Sheinbaum busca censurar a los medios mexicanos, dice Mary Anastasia O'Grady del Wall Street Journal. \n[enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.5,
+   "reasoning": "No se encontró ninguna referencia a un artículo del Wall Street Journal ni a declaraciones de Mary Anastasia O'Grady en la evidencia proporcionada. Los únicos titulares disponibles son de El Debate y El País, que no mencionan a O'Grady ni a la WSJ. La ausencia de cobertura no implica que la afirmación sea falsa, por lo que no se puede confirmar ni refutar la declaración.",
+   "outlets": [],
+   "fecha": "2026-08-16 22:55"
+  },
+  {
+   "tweet": "UN PAPELÓN DEL ÁRBITRO. LO TUVIERON QUE LLAMAR PARA QUE VEA EL PENALAZO QUE NO QUISO COBRAR",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.5,
+   "reasoning": "No se encontró evidencia que mencione un penalti o una llamada para verlo. Los titulares encontrados no hacen referencia a tal evento. Si, según los titulares de GDELT, no se menciona el penalti ni la llamada, por lo tanto no hay respaldo ni contradicción clara.",
+   "outlets": [
+    "theobjective",
+    "El_Independiente"
+   ],
+   "fecha": "2026-08-16 22:54"
+  },
+  {
+   "tweet": "¡Sinvergüenzas! Desde el 2018 se conocía la cuenta secreta de este delincuente.\n#NosGobiernanDelincuentes",
+   "claim_type": "quote_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.4,
+   "reasoning": "No se encontró evidencia que indique que la cuenta secreta del delincuente se conociera desde 2018. Los titulares encontrados (La_Razón y theobjective) no mencionan dicha información ni hacen referencia a la existencia de una cuenta secreta conocida antes de 2026.",
+   "outlets": [
+    "La_Razón",
+    "theobjective"
+   ],
+   "fecha": "2026-08-16 22:52"
+  },
+  {
+   "tweet": "🇺🇸‼️ | La Congresista Republicana, Nancy Mace, marcó postura en el Capitolio tras afirmar que \"hoy sería un buen día para deportar a Ilhan Omar\", cuestionando la permanencia en el poder de legisladores con agendas contrarias a los valores estadounidenses. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No evidence found that Nancy Mace made such statement. The sources retrieved do not mention Nancy Mace or Ilhan Omar. Therefore insufficient evidence.",
+   "outlets": [],
+   "fecha": "2026-08-16 22:51"
+  },
+  {
+   "tweet": "🚨🇲🇽 | El diputado del PAN, Federico Dôring, rebautizó al miserable \"Andy\" López Obrador, como \"López Carmona\", en alusión al llamado \"Rey del huachicol\" y expuso las denuncias en contra del hijo del expresidente pero que aún no se investigan. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró evidencia que respalde la afirmación. Los titulares encontrados no mencionan a Federico Dôring, al PAN ni la acción de rebautizar. Por lo tanto, no hay datos que confirmen ni contradigan la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 22:48"
+  },
+  {
+   "tweet": "Parece que en Ecuador unas vidas valen más que otras:\n\n• Los 4 niños de Las Malvinas fueron secuestrados, torturados y asesinados, la responsabilidad fue del Estado, y NUNCA hubo condolencias ni se dispuso que la bandera permaneciera a media asta en señal de luto.\n• Un niño de",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró evidencia que respalde ni contradiga la afirmación. Los titulares encontrados no tratan sobre el caso de los 4 niños de Las Malvinas.",
+   "outlets": [],
+   "fecha": "2026-08-16 22:46"
+  },
+  {
+   "tweet": "No me jodan csm, esta huevada es roja donde lo veas así escuálido ese pese 10 kg mojados, es agresión por donde se vea. Arbitraje basura a favor de un equipo que juega sin antidoping [enlace]",
+   "claim_type": "opinion",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.3,
+   "reasoning": "No evidence found that supports or contradicts the claim. The available headlines discuss match results and officials but do not mention doping or biased refereeing. Therefore, insufficient evidence.",
+   "outlets": [],
+   "fecha": "2026-08-16 22:44"
+  },
+  {
+   "tweet": "La decisión del gob. de ADLE de instalar embajada en Jerusalén, \"constituye una contravención al Derecho Internacional\", dice la experta en conflicto de Medio Oriente, Ang. Alba-Cuéllar. Credibilidad de nombre de Colombia, en entredicho.\n[enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.3,
+   "reasoning": "No se encontró evidencia que confirme o contradiga la afirmación. Los titulares disponibles no mencionan la decisión del gobierno de ADLE de instalar embajada en Jerusalén.",
+   "outlets": [],
+   "fecha": "2026-08-16 22:41"
+  },
+  {
+   "tweet": "OkDiario publicó está mañana un vídeo del 31 de julio en Ceuta haciéndolo pasar como si fuera de ayer a la noche.\nOkDiario fue financiado por ACOM, el lobby sionista en España, y sigue recibiendo millones de dinero público cada año por gobiernos de PP y VOX. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.6,
+   "reasoning": "No se encontró evidencia que confirme ni refute la publicación del vídeo ni la financiación mencionada. Los titulares encontrados no hacen referencia a OkDiario ni a la financiación descrita.",
+   "outlets": [],
+   "fecha": "2026-08-16 22:35"
+  },
+  {
+   "tweet": "¿Esto es verdad? ¿Por qué esto no es un escándalo nacional? ¿Se imaginan que hubiera ocurrido en el gobierno de Gustavo Petro? ¿Se imaginan el escándalo de la Revista Semana, Vicky Dávila y Juanita Gómez? El ministro de Vivienda enrumbado en medio de la tragedia que vive el país.",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.4,
+   "reasoning": "Los titulares encontrados no mencionan directamente que la ministra de Vivienda esté ‘enrumbada’ o perdida en la tragedia del país. El primer titular habla de la falta de éxito de las medidas de vivienda de Sánchez, y el segundo menciona una carta emotiva, sin referirse a la situación personal o emocional de la ministra. Por lo tanto, no hay evidencia suficiente para apoyar la afirmación.",
+   "outlets": [
+    "El Debate",
+    "Huffington Post"
+   ],
+   "fecha": "2026-08-16 22:33"
+  },
+  {
+   "tweet": "🇺🇸🇰🇵🇰🇷 | Trump: Basado en mi muy buena relación con Kim Jong Un, de Corea del Norte, no estoy contento con el hecho de que Estados Unidos haya acordado, hace mucho tiempo, participar en Ejercicios Militares Conjuntos con Corea del Sur.\n\nEstos ejercicios no solo son costosos, con [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.3,
+   "reasoning": "No se encontró ninguna fuente que confirme que Trump haya hecho tal declaración. Los titulares disponibles se centran en temas nucleares y de seguridad de Corea del Norte y Corea del Sur, pero no incluyen citas ni menciones de Trump sobre ejercicios militares conjuntos con Corea del Sur.",
+   "outlets": [],
+   "fecha": "2026-08-16 22:32"
+  },
+  {
+   "tweet": "Lo de la tropa israelí en Colombia es la más burda politización de una tragedia, es jugar con el dolor y con la vida de los colombianos. \nLo de Abelardo lo venían cocinando hace rato, con seguridad ya tiene montado el plan para lavarle la cara al sionismo y entregarle cuanto",
+   "claim_type": "opinion",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.9,
+   "reasoning": "No se encontró ninguna fuente que confirme la presencia de tropas israelíes en Colombia ni que Abelardo de la Espriella haya planificado alguna acción relacionada con Israel. Los titulares encontrados (por ejemplo, sobre movimientos militares en Marruecos, Gaza o la relación Israel‑Venezuela) no abordan el tema de la presencia israelí en Colombia. Por lo tanto, la evidencia disponible no respalda ni contradice la afirmación.",
+   "outlets": [
+    "El_Debate",
+    "Europa_Press",
+    "elmundo",
+    "Público",
+    "La_Razón",
+    "elespanol",
+    "MAECgob",
+    "EFEVerifica",
+    "Newtral"
+   ],
+   "fecha": "2026-08-16 22:31"
+  },
+  {
+   "tweet": "paso a paso",
+   "claim_type": "opinion",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.0,
+   "reasoning": "El modelo no emitio veredicto tras las busquedas.",
+   "outlets": [],
+   "fecha": "2026-08-16 22:27"
+  },
+  {
+   "tweet": "Duvalier Sánchez, persona no grata en Cali.",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.9,
+   "reasoning": "No se encontró ninguna fuente que mencione a Duvalier Sánchez como persona no grata en Cali. Los titulares encontrados se refieren a Pedro Sánchez y no a Cali, por lo que no hay evidencia que respalde la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 22:26"
+  },
+  {
+   "tweet": "🚨🇧🇷 | BRASIL SERÁ DE DERECHA: Miles de patriotas brasileños acompañaron en Río de Janeiro al derechista Flávio Bolsonaro en el lanzamiento de su campaña presidencial. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.4,
+   "reasoning": "No se menciona la cifra de asistentes en los titulares de los artículos encontrados. Los títulos de El_Periodico y elmundo (2026‑07‑25) solo describen el lanzamiento de la campaña y la presencia de Milei, sin indicar cuántos patriotas asistieron. Por lo tanto, no hay evidencia suficiente para confirmar ni refutar la afirmación.",
+   "outlets": [
+    "El_Periodico",
+    "elmundo"
+   ],
+   "fecha": "2026-08-16 22:25"
+  },
+  {
+   "tweet": "🚨 ¡ CAEN RATAS DEL FACE!\nEngancharon a una persona con un supuesto intercambio: una consola + $3 mil en efectivo por un iPhone 17.\n\nAl momento del encuentro, le arrebataron sus cosas y huyeron pero no llegaron muy lejos. Nuestra Policía Auxiliar #BlindarCuauhtémoc las ubicó y [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró cobertura de este incidente en los titulares disponibles. Los titulares encontrados tratan sobre estafas de iPhone 17 en tiendas (por ejemplo, \"Detenido por estafar a una tienda de Valladolid al devolver una caja con imanes haciéndola pasar por un iPhone 17\" – El Debate, 2026‑07‑08) y sobre métodos de robo en aparcamientos, pero no mencionan a una víctima con una consola y $3 000, ni la intervención de la Policía Auxiliar #BlindarCuauhtémoc. Por lo tanto, no hay evidencia que respalde la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 22:24"
+  },
+  {
+   "tweet": "Un presidente que llegó a alimentar su egolatría en medio de la peor tragedia que ha vivido nuestro país en las últimas décadas. Mientras Duque repartía dulces, estos se están gastando la plata en balones contramarcados con el nombre de su partido. ¿Esas son las “ayudas [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.3,
+   "reasoning": "No se encontró evidencia que respalde ni contradiga la afirmación. Los titulares encontrados (El Debate 2026‑08‑12, 20minutos 2026‑08‑11, etc.) no mencionan a Duque ni la distribución de dulces o balones. Por lo tanto, la evidencia es insuficiente.",
+   "outlets": [],
+   "fecha": "2026-08-16 22:23"
+  },
+  {
+   "tweet": "¡URGENTE!\nEl genocida Ejército de Liberación Nacional acaba de asesinar cobardemente a tres policías en Norte de Santander.\nLa criminalidad celebra este atentado como un “golpe” directo contra el nuevo gobierno.\nPresidente Abelardo de la Espriella:\n¡Salve usted la patria!\nA la [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.0,
+   "reasoning": "...",
+   "outlets": [
+    "La_Vanguardia",
+    "Libertad Digital",
+    "La_Razón",
+    "El_Debate",
+    "policia",
+    "rtve",
+    "Boatosorg",
+    "EFEVerifica"
+   ],
+   "fecha": "2026-08-16 22:18"
+  },
+  {
+   "tweet": "🇪🇸🇲🇦 | Los invasores marroquíes gritan «Allahu Akbar» mientras rezan y leen el Corán en la playa del Trampolín, en Ceuta, donde han instalado un poblado chabolista.  [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.3,
+   "reasoning": "La evidencia disponible proviene de varios titulares de El_Debate (2026‑08‑04 y 2026‑08‑01) que describen una avalancha de jóvenes marroquíes cruzando Ceuta, pero no menciona la frase 'Allahu Akbar', la práctica de rezar o leer el Corán, la playa del Trampolín ni la instalación de un poblado chabolista. Dado que la información no cubre los elementos clave de la afirmación, no se puede confirmar ni refutar la misma.",
+   "outlets": [
+    "El_Debate"
+   ],
+   "fecha": "2026-08-16 22:17"
+  },
+  {
+   "tweet": "Me ayudan a denunciar, es un pixel q se unió en junio y se nota que su cuenta es solo para tirarles a los chicos‼️\n\n[enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "La evidencia encontrada se refiere a noticias sobre los teléfonos Google Pixel (por ejemplo, 20minutos y elespanol) y no menciona a ninguna persona llamada Pixel ni a una cuenta de redes sociales que se haya unido en junio. No hay fuentes que confirmen ni contradigan la afirmación sobre una cuenta de usuario. Por lo tanto, no se puede determinar la veracidad de la afirmación con la información disponible.",
+   "outlets": [
+    "20minutos",
+    "elespanol",
+    "La_Razón"
+   ],
+   "fecha": "2026-08-16 22:16"
+  },
+  {
+   "tweet": "📊 Encuesta de @___ revela que 6 de cada 10 creen que EU sabe algo grave sobre Andy\n\n54% considera que el retiro de visa aumenta la sospecha de corrupción o huachicol\n\n56.5% pide investigarlo de inmediato\n\nAdemás, 56.4% cree que el caso afecta la imagen de Morena [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró evidencia que respalde ni contradiga la afirmación. Los titulares disponibles no mencionan a @___, a Andy ni a la UE en el contexto de una encuesta.",
+   "outlets": [],
+   "fecha": "2026-08-16 22:14"
+  },
+  {
+   "tweet": "Flavio Bolsonaro dio inicio formal a su campaña con una masiva movilización contra el socialista Lula da Silva, quien mantiene encarcelado injustamente a su padre, Jair Bolsonaro. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.5,
+   "reasoning": "Los titulares encontrados (El_Periodico, lagaceta, eldiario, Libertad Digital) describen la candidatura de Flavio Bolsonaro pero no mencionan una movilización contra Lula ni la afirmación de que Lula mantiene encarcelado injustamente a Jair Bolsonaro. No hay evidencia que confirme ni refute la parte de la afirmación sobre Lula y el encarcelamiento. Por lo tanto, la evidencia disponible es insuficiente para sostener la afirmación.",
+   "outlets": [
+    "El_Periodico",
+    "lagaceta",
+    "eldiario",
+    "Libertad Digital"
+   ],
+   "fecha": "2026-08-16 22:13"
+  },
+  {
+   "tweet": "DATO MATA RELATO: Tomy Dente dejó muda a Cecilia Roth. Ella dijo que ser de derecha significa que no te importa el otro y él le enumeró todo el desastre que hizo el kirchnerismo en el país. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna fuente que mencione a Tomá Dente, a Cecilia Roth, ni a una conversación sobre la derecha y el kirchnerismo. Los titulares encontrados (por ejemplo, sobre Cecilia Böhl Larrea, Patricia Ortega Dolz, etc.) no están relacionados con la afirmación. Por lo tanto, no hay evidencia suficiente para apoyar ni refutar la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 22:10"
+  },
+  {
+   "tweet": "🇮🇷🇺🇸 Irán se atribuye la victoria frente a Estados Unidos e Israel, afirmando que sus rivales fracasaron militarmente. Teherán ratifica el control total sobre el estratégico estrecho de Ormuz y rechaza el reclamo de propiedad de Donald Trump.",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.8,
+   "reasoning": "No se encontró evidencia que indique que Irán haya atribuido una victoria frente a EE. UU. e Israel, según los titulares disponibles. Si, según elespanol (2026-07-25), el artículo menciona la acción de Teherán pero no una victoria; Público (2026-07-06) y El_Pais (2026-07-19) tampoco reportan tal afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 22:09"
+  },
+  {
+   "tweet": "Rodri ha decidido fichar por el club cliente de Negreira. Uno de los faros del españolismo mundialista estampa su firma en un contrato con el brazo propagandístico del independentismo catalán. Chico, qué sé yo, todos tenemos nuestras contradicciones. \n\nPor culpa exclusiva de esos [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.3,
+   "reasoning": "No se encontró ninguna noticia que indique que Rodri haya firmado con un club cliente de Negreira ni que haya firmado con una entidad vinculada al independentismo catalán. Los titulares disponibles (por ejemplo, abc 2026‑07‑16 sobre el caso Negreira y El Periódico 2026‑07‑23 sobre Rodri en el once ideal) no mencionan tal acuerdo.",
+   "outlets": [
+    "El_Periodico",
+    "elespanol",
+    "La_Razón",
+    "Newtral",
+    "abc",
+    "Libertad Digital"
+   ],
+   "fecha": "2026-08-16 22:07"
+  },
+  {
+   "tweet": "🏆 Sudamericano #Sub17FS\n\n🔥🇦🇷🔥🇦🇷 ¡¡¡ARGENTINA CAMPEÓN!!!🔥🇦🇷🔥🇦🇷 [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No evidencia encontrada que confirme la existencia o realización de un torneo Sudamericano Sub-17 Femenino. Los titulares recuperados se refieren a temas de fútbol español y no mencionan a Sudamérica ni a un campeonato sub-17 femenino. Por lo tanto, no se puede apoyar ni refutar la afirmación con la evidencia disponible.",
+   "outlets": [],
+   "fecha": "2026-08-16 22:05"
+  },
+  {
+   "tweet": "Es IMPRESIONANTE que ya no solo seamos los saharauis, sino los dos más prestigiosos Periodistas expertos en Marruecos, quienes hoy señalan al PSOE como siervo de Marruecos. \n\nIgnacio Cembrero y José Bautista revelan hoy el secreto a voces que muchos ya veníamos denunciando. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.3,
+   "reasoning": "No se encontró ninguna fuente que mencione a dos periodistas expertos en Marruecos señalando al PSOE como siervo de Marruecos. Los artículos encontrados se refieren a la detención de Ali Lmrabet, pero no a su opinión sobre el PSOE. Por lo tanto, no hay evidencia que respalde la afirmación. Si, según [elmundo] (2026-07-13), se menciona la detención de Ali Lmrabet, pero no su postura sobre el PSOE.",
+   "outlets": [
+    "elmundo",
+    "Europa_Press",
+    "El_Debate",
+    "El_Independiente"
+   ],
+   "fecha": "2026-08-16 22:03"
+  },
+  {
+   "tweet": "Lo que juega este pibe es un escándalo.\n\nPerfectamente traído Tobi Andrada. [enlace]",
+   "claim_type": "quote_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna fuente que mencione a Tobi Andrada ni que describa un escándalo relacionado con él. Los titulares recuperados tratan temas distintos (expulsión de Enzo Fernández, decretos de Milei, etc.) y no contienen información que respalde ni contradiga la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 22:01"
+  },
+  {
+   "tweet": "🚨 LA LITUANA CLAUDIA SHEINBAUM (@___ ) Y SUS MORENISTAS YA FABRICAN AL NUEVO ENEMIGO: ESTADOS UNIDOS\n\nVean esto.\n\nMorenistas salen a las calles a llevarle a la gente el periódico Regeneración y, mientras lo reparten, les dicen que retirarle la visa a Andy López Beltrán [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró cobertura en los titulares listados que mencione a morenistas distribuyendo el periódico Regeneración ni la retirada de la visa de Andy López Beltrán. Los titulares disponibles (por ejemplo, sobre la Fiscalía y Begoña Gómez) no abordan el tema de la campaña de morenistas ni la figura de Andy López Beltrán. Por lo tanto, no hay evidencia suficiente para confirmar ni refutar la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 21:58"
+  },
+  {
+   "tweet": "Hoy, desde el CEN de @___, ofrecimos una conferencia de prensa junto a @___, @___ y @___ para exigir respuestas ante los señalamientos que involucran a “Andy” López Beltrán y sus presuntos vínculos con el crimen organizado.\n\nDesde el PAN [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.6,
+   "reasoning": "No se encontró cobertura de la conferencia de prensa en los titulares encontrados. La Vanguardia (2026‑07‑21) y el_confidencial (2026‑07‑25) no mencionan la conferencia de prensa del CEN de Acción Nacional con los nombres indicados. No hay evidencia que confirme la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 21:56"
+  },
+  {
+   "tweet": "💣🚨El representante y agente de Julián Álvarez, Fernando Hidalgo, le ha prometido al Barça, que va a sacar al jugador, SI o SI, del Atlético de Madrid, para fichar por el Barça.\n\nEl Atlético tiene total constancia de la postura, y les ha dejado claro que no hay otra solución…⏳",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.55,
+   "reasoning": "Los titulares de 20minutos (2026‑08‑05) indican que el Barça mantiene reuniones con el agente para trazar una estrategia de fichaje, pero no mencionan una promesa explícita de que el agente garantizará la salida del jugador del Atlético. No se encuentra evidencia que confirme dicha promesa, y tampoco hay fuentes que la contradigan directamente.",
+   "outlets": [
+    "20minutos"
+   ],
+   "fecha": "2026-08-16 21:52"
+  },
+  {
+   "tweet": "Durante 4 días, un equipo de 15 uniformados de @___ ha trabajado sin descanso para combatir los incendios forestales en Ortega, Tolima.\n\nCon herramientas manuales y descargas aéreas, seguiremos aportando para proteger a la comunidad hasta superar la emergencia. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.3,
+   "reasoning": "No se encontró cobertura de fuentes confiables que confirmen la presencia de un equipo de 15 bomberos de Bogotá trabajando 4 días en Ortega, Tolima. Los titulares encontrados se refieren a incendios en España y no mencionan a Bogotá ni a Ortega, Tolima. Por lo tanto, no hay evidencia que respalde la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 21:51"
+  },
+  {
+   "tweet": "Hasta nuestros días los mexicanos siguen sufriendo por lo que destruyó el PRIAN.\n\nEsta señora sigue furiosa por todo lo que el narco le arrebato en tiempos de @___, García Luna y Peña en 2012.\n\nHoy la #4T está arreglando todo, aún falta, pero vamos por buen camino. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.5,
+   "reasoning": "No evidencia encontrada que mencione la destrucción del PRIAN, la mujer en cuestión, ni la intervención de la 4T. Los titulares recuperados tratan sobre violencia de cárteles y detenciones de líderes, pero no abordan el tema del PRIAN ni la situación descrita. Por lo tanto, no se puede confirmar ni refutar la afirmación con la evidencia disponible.",
+   "outlets": [
+    "20minutos",
+    "El_Pais",
+    "Libertad Digital",
+    "el_confidencial",
+    "El_Independiente",
+    "La_Vanguardia",
+    "abc"
+   ],
+   "fecha": "2026-08-16 21:45"
+  },
+  {
+   "tweet": "En plena crisis humanitaria provocada por el terremoto, el ministro de Vivienda, @___, decidió irse de paseo a Santa Marta. Mientras miles de familias enfrentan las consecuencias de la tragedia, el ministro parece estar en otra cosa. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.3,
+   "reasoning": "No se encontró ninguna fuente que mencione al ministro @___ y su visita a Santa Marta. Los titulares disponibles (por ejemplo, los de El Debate del 2026-08-13 y 2026-08-15) se centran en el terremoto en Colombia y no hacen referencia al ministro ni a su ubicación. Por lo tanto, no hay evidencia suficiente para confirmar ni refutar la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 21:43"
+  },
+  {
+   "tweet": "Manuel Pretelt mintió en un testimonio bajo juramento.",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna fuente que mencione a Manuel Pretelt ni que indique que haya mentido bajo juramento. Los titulares disponibles se refieren a otros temas y no contienen información sobre la persona o el supuesto testimonio.",
+   "outlets": [],
+   "fecha": "2026-08-16 21:42"
+  },
+  {
+   "tweet": "🚨💥ESPELUZNANTE DELARACIONES DE RFK Jr. :\n\nRFK Jr. HA REVELADO los detalles de un plan de esclavitud digital.\n\n\"Resistan ahora o serán esclavos para siempre\".\n\nHa expuesto la agenda oculta de líderes globales con una afirmación de gran impacto.\n\nHa comenzado la cuenta regresiva [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.6,
+   "reasoning": "No se encontró ninguna fuente que mencione a RFK Jr. revelando detalles de un plan de esclavitud digital. Los titulares disponibles se centran en críticas generales a la digitalización y a los tecnomagnates, pero no hacen referencia a RFK Jr. ni a un plan concreto. Por lo tanto, la evidencia disponible no es suficiente para confirmar ni refutar la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 21:41"
+  },
+  {
+   "tweet": "DESPUÉS DE 14 AÑOS, LLEGÓ EL GAS A LOS CÓNDORES\n\nPara muchos, prender la calefacción o abrir una canilla y tener agua caliente es algo normal y de todos los días. Para más de 70 familias de Los Cóndores, en Esquel, fue un reclamo de 14 años.\n\nAhora esa espera quedó atrás: [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró evidencia que respalde la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 21:39"
+  },
+  {
+   "tweet": "🚨 DE “NI LOS CONOZCO, NI GANAS” A “QUERIDO ANDRÉS, LA PATRIA TE NECESITA” 😂\n\n¡Qué vergüenza, senadora chapulina!\n\nCuando Cynthia López Castro (@___ ) era oposición, le preguntaron:\n\n—¿AMLO ha sido corrupto?\n—“Él y su familia.”\n\n—¿Amiga de los hijos de AMLO?\n—“No, ni [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna fuente que mencione a Cynthia López Castro ni la pregunta específica. Los titulares encontrados no hacen referencia a ella ni a la pregunta.",
+   "outlets": [],
+   "fecha": "2026-08-16 21:31"
+  },
+  {
+   "tweet": "Mediante el Decreto 554-26, estoy designando a Víctor Orlando Bisonó Haza como ministro de Relaciones Exteriores. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna fuente que mencione el Decreto 554-26 ni a Víctor Orlando Bisonó Haza en el rol de ministro de Relaciones Exteriores. Los titulares disponibles se refieren a otros funcionarios y temas distintos, por lo que no hay evidencia que respalde ni contradiga la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 21:29"
+  },
+  {
+   "tweet": "#Política | El buque hospital Benkos Biohó, del gobierno Petro, “estaba parado”, Abelardo De La Espriella reactivó su operación.\n[enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna fuente que mencione el buque hospital Benkos Biohó ni a Abelardo De La Espriella reactivando su operación. Los titulares encontrados se refieren a otros buques y temas, por lo que no hay evidencia que respalde ni contradiga la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 21:26"
+  },
+  {
+   "tweet": "La Sexta \"Migrantes de nacionalidad marroquí han aprovechado el reparto de comida para reclamar mejores condiciones\"\n\nLos invasores encima se quejan.\n\n¿Por qué no reclaman mejores condiciones a Mohamed VI?\n\n¿Por qué no luchan por sus derechos en Marruecos?\n[enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.6,
+   "reasoning": "No se encontró ninguna fuente que indique que los invasores se quejan. El primer titular menciona que los agentes de la Unidad de Intervención Policíal se quejan del \"maltrato constante\" (GDELT, score=0.0292), pero esto se refiere a las fuerzas policiales, no a los invasores. El segundo titular habla de atacantes que gritaron consignas, sin mencionar que se quejen (GDELT, score=0.0251). Por lo tanto, la evidencia disponible no respalda la afirmación.",
+   "outlets": [
+    "news"
+   ],
+   "fecha": "2026-08-16 21:24"
+  },
+  {
+   "tweet": "Mediante el Decreto 553-26, estoy designando a José Benedicto Hernández Tejada como director ejecutivo del Instituto Nacional de Migración. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró evidencia que confirme la designación. Los titulares encontrados no mencionan el decreto ni el nombre de la persona.",
+   "outlets": [],
+   "fecha": "2026-08-16 21:23"
+  },
+  {
+   "tweet": "🗳️📌  EEUU PRESUME A HARFUCH MIENTRAS CIERRA LA PUERTA A ANDY\n\nEEUU manda mensaje a Palacio Nacional y también a Palenque \n\nY es que la Embajada de Estados Unidos eligió como su “foto de la semana” a Ronald Johnson con Omar García Harfuch.\n\n“Bajo el liderazgo de Donald Trump y [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna referencia en los titulares proporcionados que indique que Estados Unidos haya enviado un mensaje al Palacio Nacional ni a Palenque. Los artículos listados tratan temas distintos (acuerdo de paz entre EE. UU. e Irán, política interna de Galicia, etc.) y no mencionan la acción descrita en la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 21:20"
+  },
+  {
+   "tweet": "#INDIGNACIÓN. Una enorme polémica y rechazo ciudadano ha desatado un video difundido en las últimas horas, donde se evidencia la sanción económica impuesta a un vehículo que transportaba ayudas humanitarias hacia la ciudad de Pereira con un presunto sobrepeso de tan solo 60 kilos [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.7,
+   "reasoning": "No se encontró ninguna fuente que mencione un vehículo de ayuda humanitaria con sobrepeso en Pereira, ni ninguna referencia a 60 kilos de exceso. Los titulares recuperados tratan sobre caravanas en España, envíos a Cuba y otras temáticas sin relación con Pereira. Por lo tanto, no hay evidencia que respalde ni contradiga la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 21:18"
+  },
+  {
+   "tweet": "Confundieron una emergencia humanitaria por terremoto  con un partido de fútbol. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "contradicted",
+   "confidence": 0.5,
+   "reasoning": "Si, según los titulares de GDELT, \\\"El fútbol colombiano se paraliza tras el devastador terremoto\\\", lo que indica que la emergencia fue reconocida y no confundida con un partido de fútbol. Los titulares muestran que los partidos de la Liga Profesional, del Torneo de Ascenso y del Torneo de Promoción fueron suspendidos tras el terremoto, lo que contradice la afirmación de que se confundió la emergencia con un partido de fútbol.",
+   "outlets": [],
+   "fecha": "2026-08-16 21:17"
+  },
+  {
+   "tweet": "🚨OJO: IRÁN LE CIERRA LAS PUERTAS A EU: ADVIERTE QUE LE IMPEDIRÁ ENTRAR AL GOLFO PÉRSICO, ORMUZ Y AL MAR DE OMÁN\n\nIrán elevó nuevamente la tensión con Estados Unidos al advertir que impedirá el regreso de fuerzas estadunidenses al golfo Pérsico, el estrecho de Ormuz y el mar de [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "supported",
+   "confidence": 0.5,
+   "reasoning": "Si, según el titular \\\"Irán lanza una advertencia que pone en jaque al petróleo mundial: 'El estrecho de Ormuz nunca volverá a ser lo que era'\\\" (fecha no especificada), Iran threatened to close the Strait of Hormuz and block U.S. forces, corroborando la afirmación. Otros titulares similares, como \\\"Irán vuelve a cerrar el estrecho de Ormuz 'hasta nuevo aviso'\\\" y \\\"Irán advierte que 'cualquier injerencia' de EEUU en el 'nuevo régimen' de Ormuz supondrá una violación del alto el fuego\\\", refuerzan la misma idea.",
+   "outlets": [],
+   "fecha": "2026-08-16 21:14"
+  },
+  {
+   "tweet": "Hay que exprimir a los que trabajan, que cada día son menos, para pagar las ayudas a los que no trabajan y votan en 2027, que cada día son más. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.7,
+   "reasoning": "No se encontró evidencia que respalde la afirmación. Los titulares encontrados no mencionan la política de exprimir trabajadores ni la financiación de ayudas para no trabajadores que voten en 2027. Por lo tanto, no se puede confirmar ni refutar la afirmación con la información disponible.",
+   "outlets": [
+    "news"
+   ],
+   "fecha": "2026-08-16 21:12"
+  },
+  {
+   "tweet": "La soberanía nacional se la entregan al crimen organizado. Se la pasan gritando “injerencia extranjera” en todas partes, pero nunca denunciaron la injerencia del narco en sus campañas y elecciones; claro, solo denuncian la injerencia que no les conviene. Tremendos delincuentes.",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.8,
+   "reasoning": "No se encontró evidencia que indique que la soberanía nacional se entregue al crimen organizado. Los titulares citados hablan de la necesidad de más competencias para combatir el narcotráfico y el crimen organizado, pero no de una transferencia de soberanía. Por lo tanto, la afirmación no está respaldada ni contradicha por la evidencia disponible.",
+   "outlets": [
+    "news"
+   ],
+   "fecha": "2026-08-16 21:12"
+  },
+  {
+   "tweet": "El @___ en el terreno. Acciones lideradas por mi compañera @___  en solidaridad con la gente en los lugares de la emergencia.",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró evidencia que mencione a @___ ni a @___ en las fuentes disponibles. Los titulares encontrados hablan de solidaridad general, artistas donando tras terremotos y el Pacto de Estado frente a la Emergencia Climática, pero no hacen referencia a la organización @___ ni a la persona @___.",
+   "outlets": [
+    "news",
+    "interiorgob"
+   ],
+   "fecha": "2026-08-16 21:10"
+  },
+  {
+   "tweet": "¡Qué gusto estar en Querétaro! 🔵\n\nAcompañamos al gobernador @___ y a todo el sistema PAN del estado en este Evento por la Unidad del PAN.\n\nQuerétaro demuestra con hechos lo que significan los #BuenosGobiernosPAN: resultados, trabajo y una ciudadanía que sí se siente [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna fuente que mencione el evento en Querétaro ni la participación del gobernador @___ o del PAN. Los titulares encontrados (Pérez Llorca y Feijóo) se refieren a la política española y no tienen relación con la afirmación.",
+   "outlets": [
+    "news"
+   ],
+   "fecha": "2026-08-16 21:08"
+  },
+  {
+   "tweet": "T7-102X del régimen saliendo de Maiquetía [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna fuente que mencione el vuelo R7-102X saliendo de Maiquetía. Los titulares encontrados no hacen referencia a dicho vuelo.",
+   "outlets": [],
+   "fecha": "2026-08-16 21:07"
+  },
+  {
+   "tweet": "Uniformes y balones contramarcados con “Defensores de la Patria”. Se llama “batalla cultural”, la prometieron y  están usando la emergencia para promoverla.",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna fuente que mencione la presencia de uniformes o balones con la inscripción 'Defensores de la Patria', ni que se haya llamado a la emergencia para promover una batalla cultural. Los titulares disponibles no abordan este tema.",
+   "outlets": [],
+   "fecha": "2026-08-16 21:05"
+  },
+  {
+   "tweet": "Como cada cosa que hacen desde el régimen…se equivocan! La manipulación de las cifras de las excarcelaciones está cohesionando a los ciudadanos alrededor de una sola voz: Que sean todos! Los queremos a todos fuera! #LibertadParaLosPresosPoliticos [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.3,
+   "reasoning": "No se encontró ninguna fuente que cite directamente esa frase. Los titulares disponibles muestran un discurso duro sobre inmigración, pero no contienen la expresión exacta ni la atribución a un hablante concreto. Por lo tanto, la evidencia no es suficiente para confirmar ni refutar la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 21:04"
+  },
+  {
+   "tweet": "#AtenciónDeEmergencias | El 2281-0888 y el 7070-3307 son las líneas telefónicas a las que puede llamar ante emergencias. El Gobierno del Presidente @___ permanece atento con monitoreos a escala nacional. #SecretaríaDePrensa [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.3,
+   "reasoning": "No se encontró evidencia que confirme ni contradiga la afirmación. Los titulares recuperados se refieren a incidentes de violencia en Honduras y a servicios telefónicos en Venezuela, sin mencionar las líneas de emergencia citadas ni al Gobierno de Nayib Bukele.",
+   "outlets": [],
+   "fecha": "2026-08-16 21:02"
+  },
+  {
+   "tweet": "No duraron 48 horas las \"jaulas de la loca\". Jorge Rodríguez, Héctor Rodríguez, el papá de Héctor, Delcy y las construcciones improvisadas y apuradas en Ciudad Caribia, politiqueando y entregando casas de cartón. La naturaleza vuelve a derrotarlos. Vean cómo quedó Ciudad Caribia. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró evidencia que respalde la existencia de Ciudad Caribia ni la entrega de casas de cartón por los funcionarios citados. Los titulares disponibles en GDELT se refieren a temas distintos, como vivienda en Castilla y León, casas de Georgina Rodríguez, terremotos en Venezuela y la Gran Misión, sin mencionar a Ciudad Caribia ni a los funcionarios mencionados. Por lo tanto, no hay evidencia suficiente para confirmar la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 20:59"
+  },
+  {
+   "tweet": "-Sánchez puso a dedo en Correos a su amigo de la infancia\n\n-El amigo se puso un sueldo de más de 200.000 euros\n\n-Contrató a la empresa de su hermano un 40% más cara\n\n-Tras 5 años se fue de Correos, dejándola en números rojos y a punto de quiebra\n\nNo es magia, son tus impuestos. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.6,
+   "reasoning": "No se encontró ninguna fuente que mencione un sueldo superior a 200.000 euros. El primer titular menciona 79.000 euros en pagos totales, el segundo 22.200 euros. Por lo tanto, no hay evidencia que respalde la afirmación.",
+   "outlets": [
+    "news"
+   ],
+   "fecha": "2026-08-16 20:58"
+  },
+  {
+   "tweet": "Desde ayer estoy recibiendo denuncias desde Pereira y Cali sobre el accionar de la israelíes. Los voluntarios y comunidades  han sido relegados completamente, están usando maquinaria pesada indiscriminadamente, le dan órdenes a la policía. \n\nEstán cometiendo un error incalculable",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró cobertura en los titulares de GDELT que mencione a Israel, a voluntarios, a comunidades, maquinaria pesada o a la policía en Pereira o Cali. Los titulares disponibles se refieren a operaciones policiales en Vallecas, a un policía en España, a relaciones diplomáticas entre Israel y Colombia, y a Aena en Colombia. Por lo tanto, no hay evidencia que respalde la afirmación.",
+   "outlets": [],
+   "fecha": "2026-08-16 20:57"
+  },
+  {
+   "tweet": "No hable carreta señora; la barrida 2022-2026 de todo lo que sonara a gobiernos pasados, no solo de Duque, fue generalizada. \n\nAcabaron con el talento técnico de muchas entidades, barrieron con la capacidad estatal construida por años. Hicieron del odio a la tecnocracia una",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.3,
+   "reasoning": "No se encontró evidencia que confirme una barrida generalizada de gobiernos pasados entre 2022 y 2026; los titulares disponibles no abordan este tema.",
+   "outlets": [],
+   "fecha": "2026-08-16 20:55"
+  },
+  {
+   "tweet": "🇺🇸‼️ | “Si quieres el sueño americano, tienes que adoptar los valores americanos\", sentenció Bill Maher sobre los inmigrantes que rechazan la asimilación cultural en Estados Unidos. El presentador subrayó que proteger la civilización occidental no es un acto de racismo y marcó un [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.5,
+   "reasoning": "No se encontró evidencia que respalde ni contradiga la afirmación. Los titulares disponibles (por ejemplo, \"El 'efecto Trump' entierra el sueño americano\" y \"Cómo integrar la inmigración\") no abordan directamente la relación entre adoptar valores americanos y alcanzar el sueño americano.",
+   "outlets": [],
+   "fecha": "2026-08-16 20:53"
+  },
+  {
+   "tweet": "Este vídeo del compositor sueco Avicii, posiblemente le costó la muerte.\n\nEstuvo en la isla de Epstein y decidió una denuncia mundial pero apareció muerto antes de presentarla.\n[enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.6,
+   "reasoning": "No hay evidencia que confirme que la persona mencionada haya estado en la isla de Epstein ni que haya decidido presentar una denuncia mundial. Se reporta que Daniel Siad, reclutador de modelos para Epstein, fue encontrado muerto cerca de París, pero los artículos no mencionan una denuncia ni su presencia en la isla. Por lo tanto, la afirmación no puede ser confirmada ni refutada con la evidencia disponible.",
+   "outlets": [
+    "news"
+   ],
+   "fecha": "2026-08-16 20:50"
+  },
+  {
+   "tweet": "Empezaron con el bulo de la sanción de laUEFA y que ningún jugador querría fichar. Luego con la milonga de si estamos tiesos y pagamos a plazos, como se hacen en la mayoría. Ahora ya toca recurrir a las inscripciones de Tebas el madridista y el CSD. Ninguna sorpresa, previsibles!",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.6,
+   "reasoning": "No se encontró evidencia que indique que el rumor comenzó con la sanción de la UEFA ni que ningún jugador quisiera fichar. Los titulares encontrados (por ejemplo, [1] y [2]) solo mencionan sanciones de la UEFA sin referirse a un bulo ni a la actitud de los jugadores.",
+   "outlets": [],
+   "fecha": "2026-08-16 20:49"
+  },
+  {
+   "tweet": "Ceuta, convertida en un polvorín: «Hay reyertas, robos, navajas… y 10 detenidos cada día» [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna fuente que mencione arrestos diarios en Ceuta ni que describa la ciudad como un polvorín con reyertas, robos y navajas. La evidencia recuperada se refiere a operaciones policiales en otras localidades (Pontevedra, Vitoria, Lleida, Leganés, Valladolid, etc.) y no aborda la situación en Ceuta.",
+   "outlets": [],
+   "fecha": "2026-08-16 20:47"
+  },
+  {
+   "tweet": "Oye oye lo de Rodrigo de Paul cada vez es más ridículo.\n\nQue hace presumiéndole al ÁRBITRO un título con el Inter Miami y le dice “vos no lo tenes? Yo hice esto”\n\nEstán muy enfermos 😭😭😭😭 [enlace]",
+   "claim_type": "opinion",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna fuente en la evidencia proporcionada que mencione a Rodrigo de Paul haciendo esa declaración. Los titulares disponibles se refieren a otros temas (Luis Suárez, Messi, etc.) y no contienen información sobre el supuesto comentario al árbitro.",
+   "outlets": [],
+   "fecha": "2026-08-16 20:46"
+  },
+  {
+   "tweet": "Es de una gravedad extrema y de una tristeza infinita que un periodista tan reputado como Ignacio Cembrero reconozca por primera vez y públicamente que la persecución judicial que sufre por parte del régimen marroquí cuenta con el APOYO del Gobierno español. De su propio Gobierno [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.2,
+   "reasoning": "No se encontró ninguna fuente que mencione a Ignacio Cembrero ni su declaración sobre el apoyo del Gobierno español. La evidencia disponible se refiere a la detención del periodista Ali Lmrabet y no aborda a Cembrero ni a su posición.",
+   "outlets": [],
+   "fecha": "2026-08-16 20:44"
+  },
   {
    "tweet": "No apartes la mirada, no evites el tema. Esto es Ceuta, España. Es tu país. Nuestro país. Son nuestros compatriotas.\nY el gobierno dejó que los invadieran y ahora los ha abandonado. Han violado a 15 mujeres -algunas niñas- en apenas 15 días. Tienen miedo.\n\nPor favor,  reacciona",
    "claim_type": "event_claim",
