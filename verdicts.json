@@ -1,14 +1,48 @@
 {
  "stats": {
-  "total": 570,
+  "total": 573,
   "supported": 26,
   "contradicted": 46,
   "misleading": 12,
   "outdated": 1,
-  "insufficient": 485,
-  "actualizado": "2026-12-11 12:46 UTC"
+  "insufficient": 488,
+  "actualizado": "2026-12-11 12:51 UTC"
  },
  "verdicts": [
+  {
+   "tweet": "Entonces el sinvergüenza de @___ llega a Buenaventura, un Distrito con miles de necesidades producto de esta tragedia, repartiendo BALONES DE FÚTBOL CON SU MARCA DE CAMPAÑA, ¿y eso SÍ NO ES POLITIZAR LA TRAGEDIA?\n\nHáganme el 🤬 favor. [enlace]",
+   "claim_type": "opinion",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.0,
+   "reasoning": "No se encontró ninguna fuente que confirme la acción descrita. Los titulares disponibles se refieren a temas distintos y no mencionan a la persona ni la actividad en Buenaventura.",
+   "outlets": [],
+   "fecha": "2026-12-11 12:49"
+  },
+  {
+   "tweet": "Seguidores de la dictadura chavista, hoy encabezada por Delcy Rodríguez, salen a manifestarse pidiendo la expulsión de EEUU e Israel de Venezuela. [enlace]",
+   "claim_type": "event_claim",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.6,
+   "reasoning": "No evidencia directa de manifestaciones o declaraciones de seguidores de la dictadura chavista pidiendo la expulsión de EEUU e Israel. Los titulares encontrados se centran en la política exterior y relaciones diplomáticas, sin mencionar protestas. Por lo tanto, no se puede confirmar ni refutar la afirmación con la evidencia disponible.",
+   "outlets": [
+    "El_Español",
+    "El_Pais",
+    "abc"
+   ],
+   "fecha": "2026-12-11 12:48"
+  },
+  {
+   "tweet": "El video completo de @___ es indignante.\n\nNo llega con ayudas. Les dice a personas que han nacido, crecido y vivido toda su vida en condiciones precarias que les va a entregar madera y cemento para que ellas mismas reconstruyan sus casas.\n\nY, como si fuera poco, pide",
+   "claim_type": "opinion",
+   "verdict": "insufficient_evidence",
+   "confidence": 0.0,
+   "reasoning": "No se encontró ninguna fuente que mencione el video de @___ ni describa su contenido. Los titulares encontrados se refieren a otros videos y no proporcionan información relevante para evaluar la afirmación.",
+   "outlets": [
+    "elmundo",
+    "edatv"
+   ],
+   "fecha": "2026-12-11 12:47"
+  },
   {
    "tweet": "La solidaridad de la gente en Bogotá ha sido maravillosa. Somos una nevera... pero una nevera generosa, llena y siempre lista a ayudar. \n\nA esta hora, superamos las 1.800 toneladas de ayuda humanitaria enviadas desde nuestra ciudad a las zonas más afectadas por el terremoto. \n\nA [enlace]",
    "claim_type": "event_claim",
